@@ -14,7 +14,7 @@ import Foundation
  */
 public class FRDIntentParameters: NSObject {
 
-  /// The usual keys to get the infomation from extras of intent.
+  /// The usual keys to get the information from extras of intent.
   @objc public static let title = "FRDIntentTitleKey"
   @objc public static let hidesBottomBarWhenPushed = "FRDIntentHidesBottomBarWhenPushedKey"
   @objc public static let URL = RouteManager.URLRouteURL

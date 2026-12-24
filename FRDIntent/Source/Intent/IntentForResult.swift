@@ -33,7 +33,7 @@ import Foundation
    
    - parameter requestCode: The integer request code originally supplied to startControllerForResult(), 
                             allowing you to identify who this result came from.
-   - parameter resultCode: The result code returned by the child conroller.
+   - parameter resultCode: The result code returned by the child controller.
    - parameter data: A dictionary which can return result data to the caller.
   */
   func controllerDidReturn(withReqeustCode requestCode: Int, resultCode: FRDResultCode, data: [String: Any])

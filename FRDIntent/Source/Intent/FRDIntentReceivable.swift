@@ -14,7 +14,7 @@ import Foundation
 @objc public protocol FRDIntentReceivable {
 
   /**
-   Initialzier with extra data.
+   Initializer with extra data.
    
    - parameter extras: The extra data.
    */
