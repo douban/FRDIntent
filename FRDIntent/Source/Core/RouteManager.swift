@@ -1,5 +1,5 @@
 //
-//  RouteManager.swfit
+//  RouteManager.swift
 //  FRDIntent
 //
 //  Created by GUO Lin on 8/30/16.
@@ -11,7 +11,7 @@ import Foundation
 /**
  RouteManager offers the public operation interface of route path search tree.
 
- We maintains two register systems in one trie tree for saving space.
+ We maintain two register systems in one trie tree for saving space.
  Every tree node's value is a tuple (clazz, handler). 
  The clazz is for FRDIntent's register.
  The handler is for URLRoute's register.
@@ -44,7 +44,7 @@ final class RouteManager {
    Register url for save the handler in the routes.
 
    - parameter url: The path for search the storage position.
-   - parameter hanlder: The handler to be saved.
+   - parameter handler: The handler to be saved.
   */
   @discardableResult func register(_ url: URL, handler: @escaping URLRoutesHandler) -> Bool {
     if let node = routes.searchNodeWithoutMatchPlaceholder(with: url), let (clazz, _) = node.value {
@@ -114,7 +114,7 @@ final class RouteManager {
   // MARK: - Search
 
   /**
-   Search the controller in in the routes whith the url.
+   Search the controller in the routes with the url.
 
    - parameter url: The url for search the clazz.
 
@@ -130,7 +130,7 @@ final class RouteManager {
   }
 
   /**
-   Search the handler in in the route whith the url.
+   Search the handler in the route with the url.
 
    - parameter url: The url for search the handler.
 

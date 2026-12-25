@@ -15,7 +15,7 @@ import Foundation
 public class FRDIntent: NSObject {
 
   /**
-   The url for identify the destination view controller.
+   The url for identifying the destination view controller.
    */
   @objc public var url: URL?
 
@@ -44,18 +44,18 @@ public class FRDIntent: NSObject {
   }
 
   /**
-   Initializer with the url for identify the destination view controller.
+   Initializer with the url for identifying the destination view controller.
    
-   - parameter url: The url for identify the destination view controller.
+   - parameter url: The url for identifying the destination view controller.
   */
   @objc public init(url: URL) {
     self.url = url
   }
 
   /**
-   Initializer with the url for identify the destination view controller.
+   Initializer with the url for identifying the destination view controller.
 
-   - parameter pathIdentifier: The path identifier for identify the destination view controller. 
+   - parameter pathIdentifier: The path identifier for identifying the destination view controller. 
    The format is url path.
    */
   @objc public convenience init(pathIdentifier: String) {
@@ -73,7 +73,7 @@ public class FRDIntent: NSObject {
   }
 
   /**
-   Put the extras datas into the intent.
+   Put the extra data into the intent.
    
    - parameter datas: the data dictionary.
    */

@@ -28,7 +28,7 @@ import Foundation
          /    |     \
     "user" "story" "subject"
       /       |        \
-  ":userId" ":storId" ":subjectId"
+  ":userId" ":storyId" ":subjectId"
     /
  "profile"
  ```
